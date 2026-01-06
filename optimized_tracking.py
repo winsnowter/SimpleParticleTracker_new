@@ -29,7 +29,7 @@ END_DATE = datetime(2022, 7, 11)
 BASE_DATE = datetime(2022, 1, 1)
 
 # 优化参数
-N_PARTICLES_PER_SOURCE = 100      # 减少粒子数（之前是1000）
+N_PARTICLES_PER_SOURCE = 1000     # 增加粒子数（v3版本，更多粒子）
 DT = 3600                          # 时间步长1小时（之前30分钟）
 SAVE_INTERVAL = 48                 # 每48步保存一次（2天保存一次）
 DIFFUSION_COEF = 0.5              # 扩散系数

@@ -10,6 +10,7 @@ __pycache__/
 
 # Results and data
 optimized_results/checkpoint_step_*.pkl
+optimized_results_merged/checkpoint_step_*.pkl
 optimized_results/particle_density.png
 optimized_results/particle_trajectories.png
 results/
@@ -22,6 +23,7 @@ results/
 # Exclude all pkl files except trajectory.pkl (important result file)
 *.pkl
 !optimized_results/trajectory.pkl
+!optimized_results_merged/trajectory.pkl
 
 # Temporary files
 nul
